@@ -125,7 +125,7 @@ const Footer = () => {
             <ul className="space-y-4 text-sm text-muted-foreground">
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-primary" />
-                <span>visionblueprintltd@gmail.com</span>
+                <span>visionblueprintsltd@gmail.com</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={16} className="text-primary" />
