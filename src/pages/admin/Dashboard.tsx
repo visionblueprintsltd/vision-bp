@@ -10,7 +10,7 @@ import {
   BarChart3, Clock, FilePlus, User
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { calculateReadingTime, calculateWordCount } from "@/lib/utils";
 
