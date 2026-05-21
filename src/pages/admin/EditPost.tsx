@@ -112,7 +112,7 @@ const EditPost = () => {
         </div>
       </div>
 
-      <main className="max-w-5xl mx-auto px-6 pt-12 relative">
+      <main className="overflow-x-hidden max-w-5xl mx-auto px-6 pt-12 relative">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-primary/5 rounded-full blur-[120px] -z-10" />
         
         <form id="edit-form" onSubmit={handleSubmit} className="space-y-10">

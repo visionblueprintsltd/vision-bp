@@ -18,7 +18,7 @@ const Index = () => {
   return (
     <>
       <Navbar />
-      <main>
+      <main className="overflow-x-hidden">
         <HeroSection />
         <AboutSection />
         <ValueProposition />

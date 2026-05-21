@@ -112,7 +112,7 @@ const BlogPost = () => {
       
       <Navbar />
       
-      <main className="flex-grow pt-32 relative">
+      <main className="flex-grow pt-32 relative overflow-x-hidden">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-[120px] -z-10" />
         
         {/* Header Section */}

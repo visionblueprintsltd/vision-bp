@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 import { Link } from "react-router-dom";
 import { NAV_LINKS } from "@/config/constants";
 import logo from "@/assets/logo.png";
+import { ThemeToggle } from "../ThemeToggle";
 
 /** Responsive navigation bar with mobile drawer */
 const Navbar = () => {
@@ -16,7 +17,7 @@ const Navbar = () => {
           <img
             src={logo}
             alt="Vision Blueprints Ltd"
-            className="h-30 brightness-0 invert"
+            className="h-30 dark:brightness-0 dark:invert transition-all"
           />
           <span className="font-display text-lg md:text-xl font-bold text-gradient-gold hidden sm:inline">
             Vision Blueprints Ltd
@@ -42,15 +43,21 @@ const Navbar = () => {
               Join Club
             </Link>
           </li>
+          <li>
+            <ThemeToggle />
+          </li>
         </ul>
 
-        <button
-          onClick={() => setOpen(!open)}
-          className="md:hidden text-foreground"
-          aria-label="Toggle menu"
-        >
-          {open ? <X size={24} /> : <Menu size={24} />}
-        </button>
+        <div className="flex items-center gap-4 md:hidden">
+          <ThemeToggle />
+          <button
+            onClick={() => setOpen(!open)}
+            className="text-foreground"
+            aria-label="Toggle menu"
+          >
+            {open ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
       </div>
 
       <AnimatePresence>

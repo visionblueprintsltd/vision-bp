@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useTheme } from "../ThemeProvider";
 
 interface FacebookCommentsProps {
   slug: string;
@@ -6,7 +7,13 @@ interface FacebookCommentsProps {
 
 export const FacebookComments = ({ slug }: FacebookCommentsProps) => {
   const [isLoaded, setIsLoaded] = useState(false);
+  const { theme } = useTheme();
   const url = `${window.location.origin}/blog/${slug}`;
+
+  // Determine color scheme based on current theme
+  const colorScheme = theme === "system" 
+    ? (window.document.documentElement.classList.contains("dark") ? "dark" : "light")
+    : theme;
 
   useEffect(() => {
     const loadFacebookSDK = () => {
@@ -70,7 +77,7 @@ export const FacebookComments = ({ slug }: FacebookCommentsProps) => {
         data-width="100%" 
         data-numposts="5"
         data-order-by="reverse_time"
-        data-colorscheme="dark"
+        data-colorscheme={colorScheme}
       ></div>
       
       {!isLoaded && (
